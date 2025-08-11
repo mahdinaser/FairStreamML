@@ -1,0 +1,3 @@
+analysis_type,model,metric,value,interpretation
+Fairness-Performance Frontier,fairness_aware,max_performance_at_min_fairness,0.3258003766478343,Best performance achievable at 0.000 fairness violation
+Adaptation Frequency,adaptive_hybrid,switch_rate,0.020087884494664157,Higher values indicate more frequent strategy switching
